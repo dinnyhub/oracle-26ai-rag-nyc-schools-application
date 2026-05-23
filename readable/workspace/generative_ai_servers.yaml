@@ -1,0 +1,19 @@
+---
+- # ====== Generative AI Service: OCI GenAI ====================
+  id: 235552019894678928
+  identification: 
+    name: OCI GenAI
+
+  endpoint-url: 
+    url: 'https://inference.generativeai.us-chicago-1.oci.oraclecloud.com'
+
+  advanced: 
+    static-id: oci_gen_ai
+    prompt-on-install: false
+
+  generative-ai-service: 
+    generative-ai-service-provider: OCI Generative AI
+    default-generative-ai-service: true
+    generative-ai-service-model-to-use: meta.llama-3.3-70b-instruct
+    generative-ai-service-additional-attributes: '{"compartmentId":"ocid1.compartment.oc1..aaaaaaaal6p4vtvg6ykzv426wxb4cwvgfrw6ztfpti2elpkali6wj3v23yla","servingMode":{"modelId":"meta.llama-3.3-70b-instruct","servingType":"ON_DEMAND"}}'
+

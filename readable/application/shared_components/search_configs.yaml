@@ -1,0 +1,34 @@
+---
+- # ====== Search Configuration: Highschool Info ===============
+  id: 238995351002378668
+  identification: 
+    name: Highschool Info
+
+  subscription: 
+    version-number: 47066982408155
+
+  source: 
+    search-type: Oracle Vector Search
+    type: Table / View
+    table-owner: Parsing Schema
+    table-name: HIGH_SCHOOL_INFO
+
+  vector-attributes: 
+    provider: DB ONNX Model # 238990801831356117
+    column-name: CHUNK_V
+    search-type: Exact
+    distance-metric: Cosine
+
+  column-mapping: 
+    primary-key-1-column-name: ID
+    title-column-name: CHUNK_C
+
+  icon-and-badge: 
+    icon-source: Initials
+
+  performance: 
+    maximum-rows-to-process: 1
+
+  advanced: 
+    static-id: highschool_info
+

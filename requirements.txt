@@ -1,0 +1,58 @@
+# Oracle APEX GenAI RAG Application Requirements
+
+# Core Database & Infrastructure
+Oracle-Database>=19c
+Oracle-APEX>=24.2
+PL/SQL-Engine
+
+# Oracle 26 AI & Vector Search
+Oracle-26AI
+Oracle-Database-ONNX-Support
+Oracle-Vector-Search
+
+# GenAI & AI Services
+OCI-Generative-AI-API>=2.0
+OCI-Python-SDK>=2.100.0
+
+# Vector Database & Embeddings
+oracle-onnx-models
+ONNX-Runtime>=1.16.0
+
+# External Database Support (Optional)
+psycopg2-binary>=2.9.0  # PostgreSQL adapter
+psycopg2>=2.9.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Configuration & Credentials Management
+python-dotenv>=1.0.0
+cryptography>=41.0.0
+
+# REST API & HTTP
+requests>=2.31.0
+
+# Monitoring & Logging
+logging-config>=0.5.0
+oracledb>=1.4.0
+
+# Development Dependencies
+sqlfluff>=2.1.0  # SQL linting
+cx_Oracle>=8.3.0  # Oracle Python driver alternative
+
+
+# ========== SYSTEM REQUIREMENTS ==========
+# - Oracle Database 21c or later (with 26 AI support)
+# - Oracle APEX 24.2 or later
+# - OCI Account with Generative AI service enabled
+# - Python 3.9+ (if using external integrations)
+# - 4GB+ RAM recommended
+# - Internet connectivity for OCI GenAI API calls
+
+
+# ========== INFRASTRUCTURE REQUIREMENTS ==========
+# - OCI Generative AI Service (Llama 3.3 70B model)
+# - OCI Vector Provider Support
+# - Network connectivity between Oracle DB and OCI
+# - HTTPS endpoints configured for secure communication

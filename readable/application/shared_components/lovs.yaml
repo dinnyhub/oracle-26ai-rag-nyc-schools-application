@@ -1,0 +1,21 @@
+---
+- # ====== List of Values: HIGHSCHOOLS.BOROUGH =================
+  id: 238883007810689845
+  identification: 
+    name: HIGHSCHOOLS.BOROUGH
+
+  subscription: 
+    version-number: 47066272592484
+
+  source: 
+    location: Local Database
+    type: Table / View
+    table-owner: Parsing Schema
+    table-name: HIGHSCHOOLS
+
+  column-mapping: 
+    return: ID
+    display: BOROUGH
+    default-sort: BOROUGH
+    sort-direction: Ascending (Nulls Last)
+

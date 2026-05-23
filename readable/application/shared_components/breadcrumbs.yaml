@@ -1,0 +1,21 @@
+---
+- # ====== Breadcrumb: Breadcrumb ==============================
+  id: 238636511479484497
+  identification: 
+    name: Breadcrumb
+
+  entries: 
+  - # ====== Entry: Search and Apply =============================
+    id: 238636765197484498
+    identification: 
+      name: Search and Apply
+      page-number: 1
+
+    execution: 
+      sequence: 10
+
+    link: 
+      target: 
+        url: 'f?p=&APP_ID.:1:&APP_SESSION.::&DEBUG.:::'
+        page: 1 # Search and Apply
+

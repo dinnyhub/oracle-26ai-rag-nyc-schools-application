@@ -1,0 +1,466 @@
+# ============================================
+# ORACLE APEX & DATABASE
+# ============================================
+
+# Oracle SQL*Developer files
+.DS_Store
+*.jws
+*.jwc
+*.jpr
+*.jpx
+
+# Compiled database objects
+*.plb
+*.pls
+*.pkb
+
+# APEX export files (backup)
+**/apex_export_*.sql
+**/apex_workspace_*.sql
+
+# Database trace and log files
+*.trc
+*.trm
+*.log
+audit.log
+trace/
+
+# APEX temporary files
+**/wwv_flow_*
+**/p_*.sql
+
+
+# ============================================
+# CREDENTIALS & SECRETS
+# ============================================
+
+# OCI credentials and API keys
+workspace/credentials/oci_*.sql
+workspace/credentials/*_credentials.sql
+**/api_keys/
+**/keys/
+*.pem
+*.key
+*.pub
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production.local
+.env.development.local
+
+# Configuration with secrets
+**/secrets.yml
+**/secrets.yaml
+**/config/secrets.conf
+**/config/local.conf
+
+# Terraform/Infrastructure
+terraform/*.tfvars
+terraform/terraform.tfstate*
+terraform/.terraform/
+
+# Oracle wallet files
+cwallet.sso
+ewallet.p12
+ewallet.pem
+sqlnet.ora
+
+
+# ============================================
+# IDE & EDITOR FILES
+# ============================================
+
+# VS Code
+.vscode/
+*.code-workspace
+.VS/
+
+# IntelliJ IDEA / DataGrip
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# SQLDeveloper
+.sqldeveloper/
+system/
+metadata/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim/Neovim
+.vim/
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+.#*
+*#*#
+
+# Atom
+.atom/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+.gradle/
+
+
+# ============================================
+# PYTHON & PACKAGE MANAGERS
+# ============================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+virtualenv/
+conda-env/
+.conda/
+
+# Poetry
+poetry.lock
+.poetry/
+
+# Pipenv
+Pipfile.lock
+.pipenv/
+
+# PIP
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+
+# ============================================
+# NODE.JS & JAVASCRIPT (if used)
+# ============================================
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+build/
+.next/
+
+# Environment
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+
+# ============================================
+# OPERATING SYSTEM FILES
+# ============================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+
+# Linux
+.Trash/
+.trash/
+
+
+# ============================================
+# BUILD & ARTIFACT FILES
+# ============================================
+
+# Build artifacts
+target/
+.gradle/
+build/
+*.o
+*.a
+*.so
+*.lib
+*.jar
+*.class
+
+# Compiled binaries
+bin/
+*.exe
+*.dll
+*.dylib
+
+# Archive files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+
+# ============================================
+# DATABASE FILES
+# ============================================
+
+# Database backups
+*.bak
+*.backup
+*.dmp
+*.exp
+
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# MySQL/PostgreSQL dumps
+*.sql.gz
+*.sql.backup
+dump.sql
+
+# APEX data export
+apex_tables_*.sql
+apex_data_*.sql
+
+# Oracle data files
+*.dbf
+*.ctl
+
+
+# ============================================
+# TESTING & QUALITY FILES
+# ============================================
+
+# Test data
+test_data/
+fixtures/
+mocks/
+test_outputs/
+
+# Coverage reports
+coverage/
+.coverage
+htmlcov/
+coverage.xml
+
+# Linting reports
+lint-report.txt
+pylint-report.txt
+sonar-report.xml
+
+# Performance profiling
+*.prof
+*.cProfile
+
+
+# ============================================
+# DOCUMENTATION
+# ============================================
+
+# Generated documentation
+docs/_build/
+site/
+dist/docs/
+
+# Temporary docs
+*.tmp
+docs/temp/
+
+# API documentation
+api-docs/
+generated-docs/
+
+
+# ============================================
+# EXCEL & OFFICE FILES (if storing raw data)
+# ============================================
+
+# Lock files from Excel
+~$*.xlsx
+~$*.xls
+~$*.docx
+
+# Temporary Office files
+*.tmp~
+
+
+# ============================================
+# DEPLOYMENT & INFRASTRUCTURE
+# ============================================
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Kubernetes
+k8s/secrets/
+*.secret.yaml
+*.secret.yml
+
+# Terraform state
+terraform.tfstate*
+.terraform/
+**/.terraform/
+
+# Ansible
+*.retry
+vault-pass.txt
+
+# CI/CD artifacts
+.circleci/cache/
+.github/workflows/secrets/
+.gitlab-ci/secrets/
+
+
+# ============================================
+# ORACLE-SPECIFIC EXCLUDES
+# ============================================
+
+# Oracle Grid Infrastructure
+$ORACLE_HOME/network/admin/
+$ORACLE_HOME/dbs/
+
+# Alert logs
+alert_*.log
+
+# Listener logs
+listener.log
+
+# Installation logs
+installActions*.log
+
+# TNS Names (if contains local IPs)
+tnsnames.ora
+listener.ora
+
+# APEX installation logs
+apex_install.log
+
+# Oracle Universal Installer logs
+oraInstall*.log
+
+
+# ============================================
+# TEMPORARY & CACHE FILES
+# ============================================
+
+# Temporary directories
+tmp/
+temp/
+.tmp/
+.cache/
+cache/
+
+# System temporary files
+.turbo/
+.yarn/cache/
+node_modules/.cache/
+
+# Lock files (unless required)
+*.lock
+
+# Backup files
+*.backup
+*.bak
+*.orig
+
+
+# ============================================
+# DOCUMENTATION METADATA
+# ============================================
+
+# Generated READMEs
+docs/generated/
+
+# Dependency trees
+dependencies.txt
+dep-tree.txt
+
+
+# ============================================
+# APPLICATION-SPECIFIC EXCLUDES
+# ============================================
+
+# High school data (if includes private info)
+private_data/
+data/raw/
+data/sensitive/
+
+# Excel source files (raw data)
+nyc_high_schools_*.xlsx
+data_export_*.csv
+
+# Generated APEX archives
+*.f950
+
+# Workspace exports
+workspace_export_*.sql
+app_export_*.sql

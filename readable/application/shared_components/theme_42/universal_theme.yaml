@@ -1,0 +1,96 @@
+---
+# ====== Theme: Universal Theme ==============================
+id: 42
+identification: 
+  theme-number: 42
+  name: Universal Theme
+  identifier: UNIVERSAL_THEME
+  version: 24.2
+
+navigation: 
+  type: List
+  navigation-bar-type: List
+
+javascript: 
+  file-urls: 
+  - '#APEX_FILES#libraries/apex/#MIN_DIRECTORY#widget.stickyWidget#MIN#.js?v=#APEX_VERSION#'
+  - '#THEME_FILES#js/theme42#MIN#.js?v=#APEX_VERSION#'
+
+css: 
+  file-urls: 
+  - '#THEME_FILES#css/Core#MIN#.css?v=#APEX_VERSION#'
+
+component-defaults: 
+  current-theme-style: Redwood Light Custom
+  page: Standard
+  navigation-bar-list: Navigation Bar
+  navigation-menu-list-position: Side
+  navigation-menu-list-(top): Top Navigation Menu
+  navigation-menu-list-(side): Side Navigation Menu
+  login-page: Login
+  error-page: Login
+  printer-friendly-page: Standard
+  breadcrumb: Breadcrumb
+  button: Text
+  legacy-calendar: Calendar
+  default-label: Optional - Floating
+  optional-label: Optional - Floating
+  required-label: Required - Floating
+  list: Links List
+  region: Standard
+  classic-report: Standard
+
+region-defaults: 
+  breadcrumbs: Title Bar
+  charts: Standard
+  forms: Standard
+  lists: Standard
+  reports: Standard
+  wizards: Standard
+  interactive-reports: Interactive Report
+
+dialog-defaults: 
+  dialog-content-region: Blank with Attributes
+  dialog-button-region: Buttons Container
+  dialog-page: Modal Dialog
+
+icons: 
+  library: Font APEX
+
+files: 
+  file-prefix: '#APEX_FILES#themes/theme_42/24.2/'
+
+styles: 
+- # ====== Style: Redwood Light Custom =========================
+  id: 238762261521554798
+  identification: 
+    name: Redwood Light Custom
+
+  settings: 
+    is-public: true
+    accessibility-tested: false
+
+  css: 
+    file-urls: 
+    - '#APEX_FILES#libraries/oracle-fonts/oraclesans-apex#MIN#.css?v=#APEX_VERSION#'
+    - '#THEME_FILES#css/Redwood#MIN#.css?v=#APEX_VERSION#'
+
+  cascading-style-sheet: 
+    css-classes: ' rw-pillar--rose rw-mode-header--dark rw-mode-nav--dark rw-mode-body-header--dark'
+
+  theme-roller-attributes: 
+    read-only: false
+    input-parameter-file-urls: '#THEME_FILES#less/theme/Redwood-Theme.less'
+    output-css-file-url: '#THEME_DB_FILES#238762261521554798.css'
+    json-configuration: '{"classes":["rw-pillar--rose","rw-mode-header--dark","rw-mode-nav--dark","rw-mode-body-header--dark"],"vars":{},"customCSS":".a-FS-bodyInner .apex-item-checkbox {\n    max-height: 320px;\n    overflow: auto;\n}\n\n.no-item-ui {\n    --a-field-input-border-width: 0px;\n    --a-field-input-background-color: transparent;\n}","useCustomLess":"N"}'
+
+files: 
+- # ====== File: 238762261521554798.css ========================
+  id: 238762657268554801
+  identification: 
+    file-name: 238762261521554798.css
+
+  attributes: 
+    mime-type: text/css
+    file-character-set: Unicode UTF-8
+

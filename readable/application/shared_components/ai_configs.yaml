@@ -1,0 +1,73 @@
+---
+- # ====== AI Configuration: Learn More AI =====================
+  id: 238798879389585393
+  identification: 
+    name: Learn More AI
+    static-id: learn_more_ai
+
+  generative-ai: 
+    service: Application Default
+    system-prompt: If the question cannot be answered based on the above context, say "Information Not Found!".
+    welcome-message: Welcome! How may I help you?
+
+  subscription: 
+    version-number: 47066984443426
+
+  rag-sources: 
+  - # ====== RAG Source: School Context ==========================
+    id: 238819528499596419
+    identification: 
+      name: School Context
+
+    source: 
+      type: SQL Query
+      sql-query: |
+        select title
+            from table( apex_search.search(
+                       p_search_static_ids => apex_t_varchar2( 'highschool_info'),
+                       p_search_expression => :APEX$AI_LAST_USER_PROMPT ) );
+
+- # ====== AI Configuration: Generate Text AI ==================
+  id: 238914391423748330
+  identification: 
+    name: Generate Text AI
+    static-id: generate_text_ai
+
+  generative-ai: 
+    service: OCI GenAI # 235552019894678928
+    system-prompt: |
+      As a parent of a kid who is seeking admission to a school, write an E-mail applying to a school.
+      Use the info provided.
+
+  subscription: 
+    version-number: 47066351355646
+
+  rag-sources: 
+  - # ====== RAG Source: Details to Generate Email Text ==========
+    id: 238926820237774336
+    identification: 
+      name: Details to Generate Email Text
+
+    description: 
+      description: The RAG source query will fetch the relevent details about a particular school. These details are then used to generate an email text for applying to a school
+
+    source: 
+      type: Function Body
+      language: PL/SQL
+      pl/sql-function-body-returning-a-clob: |
+        DECLARE
+        L_SCHOOL_NAME HIGHSCHOOLS.SCHOOL_NAME%TYPE;
+        L_PROMPT CLOB;
+        BEGIN
+            SELECT SCHOOL_NAME INTO L_SCHOOL_NAME 
+            FROM HIGHSCHOOLS WHERE ID = :P3_SCHOOL_ID;
+            L_PROMPT :=
+                q'[
+                Parent Name : ]'|| :P3_PARENT_NAME||chr(10)||chr(13) ||q'[
+                Applicant Name : ]'|| :P3_STUDENT_NAME||chr(10)||chr(13) ||q'[
+                School Name : ]'|| initcap(L_SCHOOL_NAME)||chr(10)||chr(13);
+        
+            return L_PROMPT;
+        
+        END;
+

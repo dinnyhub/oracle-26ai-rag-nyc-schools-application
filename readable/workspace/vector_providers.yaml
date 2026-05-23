@@ -1,0 +1,18 @@
+---
+- # ====== Vector Provider: DB ONNX Model ======================
+  id: 238990801831356117
+  identification: 
+    name: DB ONNX Model
+
+  endpoint-url: 
+    url: 'https://localhost'
+
+  advanced: 
+    static-id: db_onnx_model
+    prompt-on-install: false
+
+  vector-provider: 
+    vector-provider-type: Database ONNX Model
+    onnx-model-owner: DINESHP2001297GMAILCOM
+    onnx-model-name: DOC_MODEL
+
